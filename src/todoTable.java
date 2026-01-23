@@ -1,5 +1,6 @@
 import java.sql.Statement;
 import java.sql.Connection;
+import java.sql.SQLException;
 
 public class todoTable {
     public static void createTable() {
@@ -13,7 +14,7 @@ public class todoTable {
         try (Connection connection = Database.connect();
             Statement stmt = connection.createStatement()) {
             stmt.execute(query);
-        } catch (Exception e) {
+        } catch (SQLException e) {
             e.printStackTrace();
         }
     }
