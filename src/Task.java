@@ -14,7 +14,15 @@ public class Task {
         this.is_done = is_done;
     }
 
-    public void printTask() {
-        System.out.printf("%s%10s", this.name, this.is_done ? "Done" : "");
+    public String getName() {
+        return this.name;
     }
+
+    public boolean isDone() {
+        return this.is_done;
+    }
+
+    public int getId() {
+        return this.id;
+    } 
 }
